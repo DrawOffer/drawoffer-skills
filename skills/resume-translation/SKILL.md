@@ -3,7 +3,7 @@ name: resume-translation
 description: 把整份简历忠实翻译成目标语言（如中译英），保留公司、学校、产品和证书的原名或正式译名，日期、数字、联系方式和链接不变，不润色、不压缩、不新增事实，并保留原稿。用户说"把简历翻译成英文""做一份英文简历""translate my resume"时使用。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

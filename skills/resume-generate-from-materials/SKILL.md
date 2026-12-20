@@ -3,7 +3,7 @@ name: resume-generate-from-materials
 description: 在简历里还没有内容的位置，根据用户提供的岗位描述、项目资料或明确补充的事实，新写一段经历、一条 bullet 或一个字段；每个事实都要能对应到来源，不替用户编造。用户说"帮我把这个项目写进简历""根据这份资料补一段经历""我还缺个项目经历"时使用；改写已有内容用 resume-edit-local 或 resume-edit-entry-star。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

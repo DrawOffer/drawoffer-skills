@@ -3,7 +3,7 @@ name: resume-edit-workflow
 description: 修改简历时的通用规则：先判断该用局部润色、整段 STAR 重写还是从资料新增，再定位修改目标、控制改动范围，每处修改都先给用户确认、说明理由，不升级职责、不编造事实。用户说"改一下简历""优化这段""帮我润色""重写这段经历"时先读这里，再进入对应的专项 Skill。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

@@ -3,7 +3,7 @@ name: resume-edit-local
 description: 局部润色简历里的一个字段、一条 bullet 或一句选中的文字：改清晰度、语气和简洁性，形成"动作 + 对象/方法 + 结果"的表达，只用原文已有的事实。用户说"润色这句""这条怎么写更好""改得专业一点"时使用；整段经历重写用 resume-edit-entry-star。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

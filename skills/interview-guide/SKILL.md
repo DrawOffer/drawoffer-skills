@@ -3,7 +3,7 @@ name: interview-guide
 description: 结合简历和目标岗位准备面试或做复盘：把岗位要求拆成面试官会考察的能力点并对应到真实经历，预测最容易被追问的三个位置和追问链，给出 STAR 回答骨架和反问清单，复盘只依据用户给的面试记录。用户说"帮我准备面试""面试官会问什么""自我介绍怎么说""帮我复盘这场面试"时使用。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 
