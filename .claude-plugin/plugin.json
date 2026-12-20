@@ -1,14 +1,14 @@
 {
   "name": "drawoffer",
-  "version": "1.0.0",
-  "displayName": "DrawOffer 职绘 · 简历 Skills",
-  "description": "简历诊断、经历 STAR 重组、局部润色、从资料写简历、引导式创建、简历翻译、面试准备与职业规划的 Agent Skills，基于事实、改动先给用户确认。",
+  "version": "1.1.0",
+  "displayName": "DrawOffer 职绘 · 简历与求职 Skills",
+  "description": "15 个基于事实的简历与求职 Agent Skills：简历诊断、STAR 重写、专业技能与个人简介写作、从资料生成、引导式创建、翻译、真实面试逐题复盘、面试准备、职业规划与 DrawOffer MCP/CLI 数据联动。",
   "author": {
     "name": "DrawOffer 职绘",
     "url": "https://www.drawoffer.com"
   },
   "homepage": "https://www.drawoffer.com",
-  "repository": "https://github.com/ql-link/drawoffer-skills",
+  "repository": "https://github.com/DrawOffer/drawoffer-skills",
   "license": "MIT",
   "keywords": [
     "resume",

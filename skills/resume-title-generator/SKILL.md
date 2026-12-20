@@ -3,7 +3,7 @@ name: resume-title-generator
 description: 根据简历内容和投递用途给出简短、可辨识的简历标题候选，结构为"方向/岗位 + 语言或场景"，中文不超过 20 字，多个候选侧重点各不相同。用户说"帮我起个简历标题""这份简历叫什么好""给几个版本命名"时使用。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

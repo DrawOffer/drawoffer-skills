@@ -3,7 +3,7 @@ name: resume-diagnosis
 description: 以招聘方和面试官的视角只读分析简历：整体诊断、单段经历深挖、对照岗位 JD 匹配、结构与格式审查、内容问答和片段评价，用 STAR 拆解、XYZ 句式给出有原文依据的改写示例，不直接修改简历。用户说"帮我看看简历""简历有什么问题""这段实习写得怎么样""和这个岗位匹配吗""这样写行不行"时使用。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

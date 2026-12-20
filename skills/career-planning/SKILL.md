@@ -3,7 +3,7 @@ name: career-planning
 description: 根据用户的简历和已有经历给出职业方向建议：先提炼可迁移的优势，再拆解目标岗位的能力项，区分已有证据、可补强和确实缺失，最后给出未来 2–4 周带完成标准的最小行动计划，不给没有依据的薪资和录用概率。用户说"我适合做什么""想转行到 X""职业规划""下一步该补什么"时使用。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 

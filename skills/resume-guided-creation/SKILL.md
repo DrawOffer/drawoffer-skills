@@ -3,7 +3,7 @@ name: resume-guided-creation
 description: 带第一次写简历的学生从零写出第一版：一次只问一件事、能给选项就给选项，先问清目标岗位和教育背景，再逐段写教育、技能、经历和个人总结，每段写完先给用户确认。用户说"帮我写一份简历""我没写过简历""从零开始做简历""应届生简历怎么写"时使用。
 license: MIT
 metadata:
-  source: https://github.com/ql-link/drawoffer-skills
+  source: https://github.com/DrawOffer/drawoffer-skills
   homepage: https://www.drawoffer.com
 ---
 
